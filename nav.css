@@ -1,0 +1,57 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+body {
+  background-image: url("/properties/perpus.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+nav {
+  padding: 15px;
+  background-color: cornflowerblue;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+.main {
+  background-color: rgba(100, 149, 237, 0.3);
+}
+.container {
+  display: flex;
+  gap: 5px;
+  color: white;
+}
+.bar-profile, img {
+  background-color: transparent;
+  border-color: transparent;
+  width: 15px;
+}
+.nav-item,a {
+  display: flex;
+  list-style: none;
+  text-decoration: none;
+  color: white;
+  gap: 50px;
+}
+.headline {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+ol {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.content {
+  padding: 40px 50px ;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

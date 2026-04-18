@@ -1,0 +1,89 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+body {
+  background-image: url("/properties/perpus.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+nav {
+  padding: 15px;
+  background-color: cornflowerblue;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+.menu-humberger {
+  width: 20px;
+  display: none;
+}
+.container {
+  display: flex;
+  gap: 5px;
+  color: white;
+}
+.bar-profile, img {
+  background-color: transparent;
+  border-color: transparent;
+  width: 15px;
+}
+.nav-item, a {
+  display: flex;
+  list-style: none;
+  text-decoration: none;
+  color: white;
+  gap: 50px;
+}
+.hero {
+  min-height: 100vh;
+  gap: 60px;
+  padding: 120px 170px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+#typing-container {
+  height: 30px;
+}
+
+@media screen and (max-width: 760px) {
+  .navbar {
+    padding: 0;
+    display: none;
+  }
+  .ul-list {
+  left: 0;
+  top: 50px;
+  padding: 30px;
+  list-style: none;
+  color: white;
+  position: absolute;
+  background-color: rgba(100, 149, 237, 0.3);
+  width: 60vw;
+  height: 15vh;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+  .menu-humberger {
+    display: none;
+  }
+  .nav-item {
+    position: absolute;
+    background-color:  rgba(100, 149, 237, 0.3);
+    width: 100%;
+    top: 0;
+    bottom: 0;
+    padding: 60px;
+  }
+  .nav-item {
+  display: flex;
+  flex-direction: column;
+  }
+}

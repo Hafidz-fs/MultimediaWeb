@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn English</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+    <h4>Profil</h4>
+    <button onclick=showSidebar() onclick=hideSidebar() class="bar-profile"><img src="/properties/arrow.png" alt="profil"></button>
+    </div>
+    <div  class="navbar">
+    <ul class="ul-list">
+      <li>Muhamad Sultan Hafidz </li>
+      <li>Juliantoro</li>
+    </ul>
+    <div onclick=hideSidebar()><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" width="1rem" height="1rem">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/>
+      </svg>
+    </div>
+    </div>
+    <div>
+      <ul class="nav-item">
+        <li><a href="/grammer.html">Grammar</a></li>
+        <li><a href="/vocab.html">Vocabulary</a></li>
+        <li><a href="/tenses.html">Tenses</a></li>
+        <li><a href="/test.html">Test</a></li>
+      </ul>
+    </div>
+    <img src="/properties/menu.png" alt="manu" class="menu-humberger">
+  </nav>
+  <main>
+    <div class="hero">
+    <h1 class="hero-main">Learn English With Me</h1>
+    <p>Ingin mengasah kemampuan bahasa inggris anda..? Bergabunglah bersama kami untuk mengasah kemampuan berbahasa inggris anda sehingga anda dapat lancar berbicara bahasa inggris </p>
+    <h3 id="typing-container"><span id="element"></span></h3>
+    </div>
+  </main>
+  <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ["Mulai Belajar!! "],
+      typeSpeed: 200,
+      loop: true,
+      showCursor: false,
+    });
+
+    function showSidebar(){
+const navUls = document.querySelector('.navbar')
+navUls.style.display = 'flex'
+}
+
+function hideSidebar(){
+const navUls = document.querySelector('.navbar')
+navUls.style.display = 'none'
+}
+  </script>
+</body>
+</html>
